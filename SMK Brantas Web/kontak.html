@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Informasi kontak dan alamat SMK Brantas Karangkates.">
+
+    <title>Kontak | SMK Brantas Karangkates</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/script.js"></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container nav-wrap">
+
+            <a class="brand" href="index.html">
+                <img src="images/logo-smk.webp" alt="Logo SMK Brantas"
+                    style="width: 55px; height: 55px; object-fit: contain;">
+
+                <span>
+                    SMK BRANTAS
+                    <small>KARANGKATES</small>
+                </span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="nav-links">
+                <a href="index.html">Beranda</a>
+                <a href="profil.html">Profil</a>
+                <a href="jurusan.html">Jurusan</a>
+                <a href="fasilitas.html">Fasilitas</a>
+                <a href="berita.html">Berita</a>
+                <a class="active" href="kontak.html">Kontak</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- KONTEN UTAMA -->
+    <main>
+
+        <!-- JUDUL HALAMAN -->
+        <section class="page-hero">
+            <div class="container">
+
+                <span class="eyebrow light">
+                    KAMI SIAP MEMBANTU
+                </span>
+
+                <h1>Hubungi Kami</h1>
+
+                <p>
+                    Silakan hubungi sekolah untuk informasi lebih lanjut.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- INFORMASI KONTAK DAN FORMULIR -->
+        <section class="section">
+            <div class="container contact-grid">
+
+                <!-- INFORMASI KONTAK -->
+                <div>
+                    <span class="eyebrow">INFORMASI KONTAK</span>
+
+                    <h2>
+                        Mari terhubung<br>
+                        <em>dengan kami.</em>
+                    </h2>
+
+                    <div class="contact-item">
+                        <span>⌖</span>
+
+                        <div>
+                            <strong>Alamat</strong>
+
+                            <p>
+                                Jl. Loloras 14, Karangkates,
+                                Kecamatan Sumberpucung,
+                                Kabupaten Malang, Jawa Timur 65165
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <span>☎</span>
+
+                        <div>
+                            <strong>Telepon</strong>
+
+                            <p>(0341) 385876</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <span>↗</span>
+
+                        <div>
+                            <strong>Website Resmi</strong>
+
+                            <p>
+                                <a href="https://smkbrantaskarangkates.sch.id/" target="_blank" rel="noopener">
+                                    smkbrantaskarangkates.sch.id
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <a class="btn btn-primary"
+                        href="https://www.google.com/maps/search/?api=1&query=SMK+Brantas+Karangkates" target="_blank"
+                        rel="noopener">
+                        Lihat Lokasi di Maps →
+                    </a>
+
+                </div>
+
+                <!-- FORMULIR PESAN -->
+                <form class="contact-form" id="contactForm">
+
+                    <h3>Kirim Pesan</h3>
+
+                    <p class="form-intro">
+                        Formulir contoh tampilan. Pesan tidak dikirim
+                        ke server sekolah.
+                    </p>
+
+                    <label for="nama">Nama</label>
+
+                    <input type="text" id="nama" name="nama" placeholder="Nama kamu" required>
+
+                    <label for="email">Email</label>
+
+                    <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+
+                    <label for="pesan">Pesan</label>
+
+                    <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis pesan di sini..." required></textarea>
+
+                    <button class="btn btn-primary" type="submit">
+                        Kirim Pesan <span>→</span>
+                    </button>
+
+                    <p class="form-status" id="formStatus" aria-live="polite">
+                    </p>
+
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-bottom">
+            © 2026 SMK Brantas Karangkates · Website profil sekolah
+        </div>
+    </footer>
+
+</body>
+
+</html>
